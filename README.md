@@ -1,5 +1,7 @@
 # MedClaim AI 🏥✨
 
+🚀 **Live Demo:** [https://medclaim-ai-4pl4.vercel.app](https://medclaim-ai-4pl4.vercel.app)
+
 MedClaim AI is a premium, futuristic healthcare SaaS platform designed to streamline medical claims, provide AI-driven health insights, and seamlessly connect patients with healthcare providers.
 
 ## 📸 Platform Previews
