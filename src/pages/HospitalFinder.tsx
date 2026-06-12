@@ -1,6 +1,7 @@
 import { useState, useEffect, useCallback } from 'react';
 import { MainLayout } from '../components/layout/MainLayout';
 import { motion, AnimatePresence } from 'framer-motion';
+import {
   MapPin, Search, Star, Navigation, ShieldAlert, Crosshair,
   Phone, Bed, Stethoscope, AlertCircle, CheckCircle,
   RefreshCw, ExternalLink, X
